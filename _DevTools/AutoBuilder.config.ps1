@@ -6,7 +6,7 @@ $solutionName = "EnhancedBoxHelpers"
 $versionMajor = "1"
 $versionMinor = "0"
 $versionBuild = GetVersionBuild
-$versionRevision = "23"
+$versionRevision = "24"
 #build version number
 $version = GetVersion $versionMajor $versionMinor $versionBuild $versionRevision
 

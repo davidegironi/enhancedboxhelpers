@@ -8,10 +8,10 @@
     <ImportWindowsDesktopTargets>true</ImportWindowsDesktopTargets>
     <AutoGenerateBindingRedirects>true</AutoGenerateBindingRedirects>
     <AssemblyName>EnhancedBoxHelpers</AssemblyName>
-    <Version>1.0.32420.23</Version>
-    <AssemblyVersion>1.0.32420.23</AssemblyVersion>
-    <FileVersion>1.0.32420.23</FileVersion>
-    <PackageVersion>1.0.32420.23</PackageVersion>
+    <Version>1.0.32421.24</Version>
+    <AssemblyVersion>1.0.32421.24</AssemblyVersion>
+    <FileVersion>1.0.32421.24</FileVersion>
+    <PackageVersion>1.0.32421.24</PackageVersion>
     <Title>Enhanced Box Helpers</Title>
     <Description>Enhanced BoxHelpers is an helper that adds advanced functions to .NET WinForms components like ComboBox, TextBox and DateTimePicker</Description>
     <Product>Enhanced Box Helpers</Product>
